@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name           jx-showcase-create-vite-config
-// @version        0.0.1
+// @version        0.0.2
 // @match          https://jeniex.github.io/example/*
 // @run-at         document-start
 // @namespace      https://github.com/JenieX/showcase-create-vite-config

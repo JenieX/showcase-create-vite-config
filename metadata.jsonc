@@ -1,7 +1,7 @@
 {
   "$schema": "file:///D:/projects/json-schemas/metadata.json",
 
-  "version": "0.0.1",
+  "version": "0.0.2",
   "match": ["https://jeniex.github.io/example/*"],
   "run-at": "document-start",
 }
