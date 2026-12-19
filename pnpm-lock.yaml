@@ -12,8 +12,8 @@ importers:
         specifier: 1.2.30
         version: 1.2.30
       '@jeniex/create-vite-config':
-        specifier: 0.1.4
-        version: 0.1.4
+        specifier: 0.2.0
+        version: 0.2.0
       '@jeniex/inspect':
         specifier: 1.2.0
         version: 1.2.0
@@ -82,8 +82,8 @@ packages:
   '@iconify/utils@3.1.8':
     resolution: {integrity: sha512-+O6OVI44LJv3GEgH9SLfRiT0lII6WQtIaoUDj3/likUG8+Dc9DR6Q9UXs3d63wi7bYi+ogAlqZ/L2EhDeebHTA==}
 
-  '@jeniex/create-vite-config@0.1.4':
-    resolution: {integrity: sha512-vwL6McNomOf2KPTY6z3Up7ffeJDbnDAnOQJjN4RRICifB3J6DByHpkl0h9gCWQU7E0UxWgCPwD1jN7YRLFmYPg==}
+  '@jeniex/create-vite-config@0.2.0':
+    resolution: {integrity: sha512-AF9hDCGAWmzq6csN1EVdT9XZ0yNkJrGrxXydWhKaDyF5jTlofgZ+jAznToPvBqwXDK3W6q9ldr5Zcr3yMS8q7A==}
 
   '@jeniex/inspect@1.2.0':
     resolution: {integrity: sha512-myUjq/vvaYONUC706RLfOA4vQfBvuTJrnmSewQty3QS9i9NR7mJUI1dhLdoFI1Nv/9PVpKKBvEFQiycV4heEqA==}
@@ -663,7 +663,7 @@ snapshots:
       '@iconify/types': 2.0.0
       import-meta-resolve: 4.2.0
 
-  '@jeniex/create-vite-config@0.1.4':
+  '@jeniex/create-vite-config@0.2.0':
     dependencies:
       '@jeniex/utils': 1.4.2
       '@jeniex/vite-plugins': 4.0.1
